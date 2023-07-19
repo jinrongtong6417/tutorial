@@ -215,7 +215,7 @@ target_link_libraries(openimage
 
 * 如下图，双击打开文件 `main.cpp`, **手敲** 代码到文件中，并保存。**要熟练使用 ctrl+s 保存文件**
 
-```c++
+``` c++
 #include <opencv2/core/core.hpp>
 #include <opencv2/imgproc/imgproc.hpp>
 #include <opencv2/highgui/highgui.hpp>

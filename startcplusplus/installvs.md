@@ -12,11 +12,11 @@
 
 * 双击打开 `Visual Studio Setup.exe` ，点击`继续` 等待其更新结束。
 * 勾选组件 `使用C++的桌面开发`
-![installc++](/picture/2.PNG "installc++")  
+![installc++](./picture/2.PNG "installc++")  
 * 在右侧确认勾选了 `用于 Windows 的 c++ CMake 工具`
-![installCMake](/picture/3.PNG "installCMake")  
+![installCMake](./picture/3.PNG "installCMake")  
 * 可修改安装位置（也可以不修改）
-![isntallpath](/picture/1.PNG "installpath")  
+![isntallpath](./picture/1.PNG "installpath")  
 * 点击安装，等待安装结束
 
 ## 安装收尾
@@ -63,7 +63,7 @@ tips: 如果登录了账户，`visual Studio 2022` 将会将你的软件界面�
 > 微软的C#，是C++++，“++++” 就组成了 “#” :)
 
 * 如下图，在文件夹中新建文本文件 `CMakeLists.txt`
-![createdir](/picture/4.PNG "createdir")  
+![createdir](./picture/4.PNG "createdir")  
 > **CMakeLists.txt** 是CMake 编译体系的核心文件，工程目录下需要被编译的文件夹中 都应该包含一个`CMakeLists.txt`文件
 
 * 启动安装好的 `visual Studio 2022`
@@ -105,13 +105,13 @@ add_executable(helloworld main.cpp)
 
 * 到此我们已经具备运行代码的所有条件了。
 * 如下图，点击界面上方绿色按钮`选择启动项`中的下拉小按钮，选择`helloworld.exe`。
-![run](/picture/12.PNG "run")  
+![run](./picture/12.PNG "run")  
 
 * 如果没有`helloworld.exe`，按下图重新配置
-![refrsh](/picture/13.PNG "refrsh")  
+![refrsh](./picture/13.PNG "refrsh")  
 
 * 然后就可以点击 `helloworld.exe` 运行程序了，如下图
-![refrsh](/picture/14.PNG "refrsh")  
+![refrsh](./picture/14.PNG "refrsh")  
 
 ## 武功秘籍
 [《武功秘籍之菜鸟教程》](https://www.runoob.com/cplusplus/cpp-tutorial.html)
