@@ -70,24 +70,24 @@ tips: 如果登录了账户，`visual Studio 2022` 将会将你的软件界面�
 * 打开本地文件夹, 选择前面的工程目录 `studycpluscplus`
 
 * 如下图
-![mainwindow](/picture/8.PNG "mainwindow")  
+![mainwindow](./picture/8.PNG "mainwindow")  
 **解决方案资源管理器** 是工程目录树
 **输出** 是信息窗口，可以选择 `显示输出来源` 切换不同的信息提示 
 **剩余的中间部分是文件编辑区**
 
 * 如下图，右键左侧文件夹项 `studycpluscplus` 添加 -> 新建文件，将其命名为main.cpp
-![maincpp](/picture/9.PNG "maincpp")  
+![maincpp](./picture/9.PNG "maincpp")  
 
 * 如下图，双击打开文件 `main.cpp`, **手敲** [代码](https://www.runoob.com/cplusplus/cpp-tutorial.html) 到文件中，并保存。**要熟练使用 ctrl+s 保存文件**
 
-![main](/picture/10.PNG "main")  
+![main](./picture/10.PNG "main")  
 
 * 到此，我们的代码以及准备好了，接下来需要利用 `CMakeLists.txt` 文件将其编译运行。
 
 * 如下图，双击打开 `CMakeLists.txt` 文件，**手敲** cmake语句，并保存。
 **要熟练使用 ctrl+s 保存文件**
 
-![cmake](/picture/11.PNG "cmake")  
+![cmake](./picture/11.PNG "cmake")  
 
 * 语句释义
 ```cmake
