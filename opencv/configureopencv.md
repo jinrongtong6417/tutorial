@@ -11,7 +11,7 @@
 >压缩包`opencv-4.5.5.zip`是opencv的源码
 
 下载结束后双击安装到指定位置，编者将其**提取**到了D盘  
-![extractingopencv](./picture/installopencv/1.PNG "extracting opencv")  
+![extractingopencv](./picture/installopencv/1.PNG "extracting opencv"){height=150}  
 之后点击`Extract`提取文件。
 > TODO: 介绍目录每个文件的作用
 ## 2. 配置环境 
@@ -32,11 +32,10 @@
 `win+r` 唤出`运行`，输入`sysdm.cpl`，将会打开`系统属性`窗口，
 然后切换到`高级`选项卡，然后点击`环境变量`，将会打开如下窗口：
 
-
 > 或者，右键`此电脑`，选择`属性`，在打开的页面中下拉，点击`高级系统设置`，
 > 将会打开`系统属性`窗口，然后点击`环境变量`，将会打开如下窗口：
 
-![envionmentvariables](./picture/environment/6.PNG "envionment variables")  
+![envionmentvariables](./picture/environment/6.PNG "envionment variables"){width=400}  
 
 在`系统变量(S)`中点击`新建(w)...`，创建一个新的系统变量，名字是`OpenCV_DIR`，值是OpenCV的提取路径。
 在这里就是`D:\opencv\build`。
@@ -48,7 +47,7 @@
 在`系统变量(S)`中找到`Path`，双击`Path`或者点击`编辑(I)...`，
 将会打开`编辑环境变量`窗口，如下所示：  
 
-![editenvionmentvariables](./picture/environment/2.PNG "edit envionment variables")  
+![editenvionmentvariables](./picture/environment/2.PNG "edit envionment variables"){width=400}  
 
 点击`新建(N)`创建一条新的全局环境路径，然后将路径`%OpenCV_DIR%\x64\vc15\bin`输入文本框内，点击`确定`。  
 
@@ -254,7 +253,7 @@ int main()
 
 
 * 然后就可以点击 `openimage.exe` 运行程序了，如下图
-![refrsh](./picture/opencvproject/6.PNG "refrsh")  
+![refrsh](./picture/opencvproject/6.PNG "refrsh"){width=600}  
 
 **tips:** 本小结我们重点在于CMake 的项目管理，对于以后的例程，都可以在`example` 目录下新建子项目，举一反三即可。
 我们还学习了CMake 如何添加第三方库，对于初学者来说，官方提供了`xxxxConfig.cmake`文件的只需要添加环境变量 `xxxx_DIR` ，然后使用 `find_package` 语句即可。

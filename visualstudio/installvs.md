@@ -35,15 +35,15 @@ tips: 如果登录了账户，`visual Studio 2022` 将会将你的软件界面�
 * 开始使用
 该界面中，会显示你以往所打开过的项目，但因为我们是第一次打开，所以左侧的列表是空的。
 如下图，我们一般常用到后三个功能，这里我们先点击最底下的蓝色小字 `继续但无需代码`
-![startuse](/picture/5.PNG "startuse")  
+![startuse](./picture/5.PNG "startuse")  
 
 * Visual Studio 主界面
 显示了新增功能，想看的可以简单浏览一下
 接下来我们先注册一下 `visual Studio 2022`
 如下图，打开注册窗口
-![register](/picture/6.PNG "register")  
+![register](./picture/6.PNG "register"){width=500}  
 如下图，可以看到 `许可证: 30天试用(评估期)`
-![register](/picture/7.PNG "register")  
+![register](./picture/7.PNG "register"){width=500}  
 点击`使用产品密钥解锁`，输入密钥 `VHF9H-NXBBB-638P6-6JHCY-88JWH`, 然后应用即可。
 
 ## Hello World
@@ -70,7 +70,7 @@ tips: 如果登录了账户，`visual Studio 2022` 将会将你的软件界面�
 * 打开本地文件夹, 选择前面的工程目录 `studycpluscplus`
 
 * 如下图
-![mainwindow](./picture/8.PNG "mainwindow")  
+![mainwindow](./picture/8.PNG "mainwindow"){width=500}  
 **解决方案资源管理器** 是工程目录树
 **输出** 是信息窗口，可以选择 `显示输出来源` 切换不同的信息提示 
 **剩余的中间部分是文件编辑区**
