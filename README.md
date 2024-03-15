@@ -9,26 +9,26 @@
 
 #### 写作工具
 
-- [Markdown文档](./git/githelper.md) *未完成*
-- [Markdown文档中的数学公式](./git/githelper.md) *未完成*
+- [Markdown文档](./doc/markdown/markdown.md) *未完成*
+- [Markdown文档中的数学公式](./doc/markdown/markdownmath.md) *未完成*
 
 #### 协作工具
 
-- [GIT](./git/githelper.md) *未完成*
-- [Gitlab](./git/githelper.md) *未完成*
+- [GIT](./doc/git/githelper.md) *未完成*
+- [Gitlab](./doc/gitlab/gitlabhelper.md) *未完成*
 
 #### IDE
 
-- [Visual Studio 2022](./startcplusplus/installvs.md)
-- [CMake](./startcplusplus/installvs.md)
+- [Visual Studio 2022](./doc/visualstudio/installvs.md)
+- [CMake](./doc/cmake/cmake.md)
 
 #### 库
 
-- [OpenCV](./startopencv/configureopencv.md)
-- [Point Cloud Library](./startopencv/configureopencv.md) *未完成*
-- [QT](./startopencv/configureopencv.md) *未完成*
+- [OpenCV](./doc/opencv/configureopencv.md)
+- [Point Cloud Library](./doc/pointcloudlibrary/pcl.md) *未完成*
+- [QT](./doc/qt/qt.md) *未完成*
 
 #### Linux
 
-- [Ubuntu](./startopencv/configureopencv.md) *未完成*
-- [Debian](./startopencv/configureopencv.md) *未完成*
+- [Ubuntu](./doc/ubuntu/ubuntu.md) *未完成*
+- [Debian](./doc/debian/debian.md) *未完成*
