@@ -1,4 +1,5 @@
 # Git
+[Git 菜鸟教程](https://www.runoob.com/git/git-tutorial.html)
 ## Windows安装
 - 下载 [git](https://git-scm.com/download/win)
 - 启动安装包，开始安装
@@ -31,3 +32,17 @@ sudo apt-get install git
 git 设置用户名
 
 ##### .gitignore
+
+### 关键字
+在使用Git进行版本控制时，可以采用一种通用的提交消息规范，以提高团队协作和代码审查的效率。一种常见的提交消息规范是使用 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)规范，它使用一些预定义的关键字来标识提交的类型和目的。以下是一些常见的关键字和它们的含义：
+
+- feat: 新功能（feature）：表示提交引入了新的功能、功能改进或添加新的功能点。
+- fix: 修复（fix）：表示提交修复了一个Bug或解决了一个问题。
+- refactor: 重构（refactor）：表示提交对代码进行了重构，但没有添加新功能或修复Bug。
+- docs: 文档（docs）：表示提交更新了文档，例如README文件、文档注释等。
+- style: 格式（style）：表示提交对代码的格式进行了修改，如缩进、空格、格式化等，但没有改变代码的逻辑。
+- chore: 杂务（chore）：表示提交执行了与构建、工具、依赖管理等相关的杂务任务。
+- test: 测试（test）：表示提交添加或修改了测试用例。
+- perf: 性能（perf）：表示提交对代码进行了性能优化。
+- ci: 持续集成（ci）：表示提交对持续集成配置进行了修改。
+- revert: 撤销（revert）：表示提交撤销了之前的提交。

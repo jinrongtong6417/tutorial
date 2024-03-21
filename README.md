@@ -10,11 +10,13 @@
 #### 写作工具
 
 - [Markdown文档](./doc/markdown/markdown.md) *未完成*
-- [Markdown文档中的数学公式](./doc/markdown/markdownmath.md) *未完成*
+- [Markdown文档中的数学公式](./doc/markdown/markdownmath.md) *未完成* 
+- [怎么写一篇教程](./doc/markdown/editdoc.md)
 
 #### 协作工具
 
 - [GIT](./doc/git/githelper.md) *未完成*
+- [使用 Git 和他人协同](./doc/git/gitcollaboration.md)  
 - [Gitlab](./doc/gitlab/gitlabhelper.md) *未完成*
 
 #### IDE
