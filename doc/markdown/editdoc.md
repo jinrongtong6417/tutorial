@@ -9,7 +9,7 @@
 - [Markdown 教程](https://markdown.com.cn/basic-syntax/)
 - [Git](../git/githelper.md)
 
-## 1 写作工具 VSCode{#title1}
+## 1 写作工具 VSCode
 作为宇宙第一的文本编辑器，这是我们用于写作的基本平台。  
 ### 1.1 下载 VSCode (System Installer)
 
@@ -44,14 +44,14 @@ Markdown同时还支持 Latex 语法的数学公式。
 
 **Git** 的详细安装与说明已经在[这里](../git/githelper.md)介绍。这个章节将主要说明如何将自己写的Markdown文档上传到本仓库，同时，该方法也使用于其他仓库的协同。  
 > 本章节基于Windows平台，且已经按[这里](../git/githelper.md)安装了**Git** 。
-### 3.0 命令行操作 Git 的方法{#title3.0}
+### 3.0 命令行操作 Git 的方法
 - 打开一个准备存储Git仓库的文件夹
 - 在文件夹空白的地方**右键**打开菜单树
 - 选择 `Open Git Bash here` 点击  
 
 将会打开一个Git内置的控制台窗口，我们将在该窗口上进行一些协同操作，如图所示：  
 ![gitbashinit](../git/pic/gitbashinit.JPG){width=600}  
-### 3.1 克隆服务器上的仓库{#title3.1}
+### 3.1 克隆服务器上的仓库
 将服务器上已经存在的仓库克隆到自己的电脑中，打开一个准备存放本仓库的文件夹，**右键**文件夹空白的地方选择并点击 `Open Git Bash here`。  
 - 从指定地址克隆仓库  
 ```
@@ -80,8 +80,8 @@ git checkout -b jinrongtong
 
 到此，从服务器仓库克隆一个代码项目的步骤结束。
 
-### 3.2 利用VSCode写Markdown语法的文章{#title3.2}  
-打开[第一章](#title1)安装好的VSCode，通过`打开文件夹`的方式，选择[上一小节](#title3.1)克隆的仓库目录`tutorial`。VSCode将会询问是否信任文件夹中文件的作者，我们选择`是，我信任此作者`。  
+### 3.2 利用VSCode写Markdown语法的文章
+打开[第一章](#1-写作工具-vscode)安装好的VSCode，通过`打开文件夹`的方式，选择[上一小节](#31-克隆服务器上的仓库)克隆的仓库目录`tutorial`。VSCode将会询问是否信任文件夹中文件的作者，我们选择`是，我信任此作者`。  
 ![vscodeopenfolder](./pic/vscodeopenfolder.JPG){width=600}  
 
 在左边的目录树中，可以发现已经打开了工作目录。我们称其为工作空间。  
@@ -101,7 +101,7 @@ git checkout -b jinrongtong
 ### 3.3 推送本地修改到服务器仓库  
 假设，我们对`tutorial/doc/pointcloudlibrary/pcl.md`文档进行了一部分修改，我们想要对其进行版本管理，且上传到服务器仓库，与其他人写的内容进行合并。
 
-通过[前面的小节](#title3.0)说明的方法，我们在文件夹`tutorial`下打开`Git Bash`。
+通过[前面的小节](#30-命令行操作-git-的方法)说明的方法，我们在文件夹`tutorial`下打开`Git Bash`。
 
 能够让`Git`起作用的原因是，在该目录下有一个隐藏文件夹`.git`。  
 
@@ -178,8 +178,8 @@ git push --set-upstream origin jinrongtong
 前往服务器上的代码仓库 [https://git-robotlab.cpolar.cn/](https://git-robotlab.cpolar.cn/)，进入`tutorial`仓库。
 
 - 找到**代码/合并请求**
-- 新建合并请求，源分支选择自己推送的分支，目标分支选择主分支。
-![newmerge](../git/pic/newmerge.JPG){width=600}  
+- 新建合并请求，源分支选择自己推送的分支，目标分支选择主分支。  
+![newmerge](../git/pic/newmerge.JPG){width=400}  
 - 填写合适的标题，按[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)要求，如`docs: 修改PCL文档大标题`。  
 - 填写合适的描述，该描述支持Markdown语法，如`作为教程编写示例，简单改动`。  
 - 选择指派人为仓库管理员。
@@ -232,4 +232,4 @@ git merge main
 4. 最后，使用git commit命令提交解决冲突的更改。  
 >TODO: 遇到时更新解决方法  
 
-**然后回到[3.2节](#title3.2)可以继续对文档或者代码做出修改了。**  
+**然后回到[3.2节](#32-利用vscode写markdown语法的文章)可以继续对文档或者代码做出修改了。**  
