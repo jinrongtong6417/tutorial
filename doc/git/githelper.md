@@ -29,7 +29,19 @@ sudo apt-get install git
 ``` 
 
 ## Git初始化设置
-git 设置用户名
+git 初始化
+
+```
+git config --global user.name "Your Name" # 自己的 Gitlab 用户名
+git config --global user.password  "Your password" # 自己的 Gitlab 用户密码
+git config --global user.email "email@example.com" # 自己的 Gitlab 账号绑定的邮箱
+git config --global core.editor vim
+git config --global credential.helper store # 免账号密码执行fetch pull push等指令（注意：第一次使用用http协议 clone 时需输入一次用户名密码。）
+git config --global pull.rebase true # 默认pull使用rebase策略
+# 查看config内容
+git config -l
+
+```
 
 ##### .gitignore
 
