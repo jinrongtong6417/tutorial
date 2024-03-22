@@ -24,6 +24,10 @@
 - [Visual Studio 2022](./doc/visualstudio/installvs.md)
 - [CMake](./doc/cmake/cmake.md)
 
+#### 规范
+
+- [C++ 编码规范](./doc/visualstudio/cpp_style.md)
+
 #### 库
 
 - [OpenCV](./doc/opencv/configureopencv.md)
