@@ -14,7 +14,7 @@
 ### 1.1 下载 VSCode (System Installer)
 
 [VSCode](https://code.visualstudio.com/Download) 有不同平台的安装包，我们选择 `System System Installer x64` 下载，并再下载完成后安装即可，如下所示：  
-![vscode_download](./pic/vscode_download.JPG){width=600}
+![vscode_download](./pic/vscode_download.JPG){width=600}  
 ### 1.2 安装必要的 VSCode 组件  
 VSCode 是一个文本编辑器，但是他具备丰富的插件功能，安装了不同的插件之后，VSCode将变的非常有用。  
 我们需要安装插件 `Markdown Preview Enhanced`。  
@@ -22,16 +22,16 @@ VSCode 是一个文本编辑器，但是他具备丰富的插件功能，安装�
 - 在VSCode界面的左侧边栏找到组件按钮，![vscode_component](./pic/vscode_component.JPG){height=32}  
 - 在搜索框中检索 `Markdown Preview Enhanced`，并点击**安装**。  
 
-该插件是一个Markdown文件的实时预览工具。
+该插件是一个Markdown文件的实时预览工具。  
 
 ## 2 写作方式 (Markdown)  
-Markdown是一种轻量级标记语言，排版语法简洁，让人们更多地关注内容本身而非排版。它使用易读易写的纯文本格式编写文档，可与HTML混编，可导出 HTML、PDF 以及本身的 .md 格式的文件。因简洁、高效、易读、易写，Markdown被大量使用，如Github、Wikipedia、简书等。
+Markdown是一种轻量级标记语言，排版语法简洁，让人们更多地关注内容本身而非排版。它使用易读易写的纯文本格式编写文档，可与HTML混编，可导出 HTML、PDF 以及本身的 .md 格式的文件。因简洁、高效、易读、易写，Markdown被大量使用，如Github、Wikipedia、简书等。  
 
-千万不要被「标记」、「语言」吓到，Markdown的语法十分简单，常用的标记符号不超过十个，用于日常写作记录绰绰有余，不到半小时就能完全掌握。
+千万不要被「标记」、「语言」吓到，Markdown的语法十分简单，常用的标记符号不超过十个，用于日常写作记录绰绰有余，不到半小时就能完全掌握。  
 
-就是这十个不到的标记符号，却能让人优雅地沉浸式记录，专注内容而不是纠结排版，达到「心中无尘，码字入神」的境界。  
+就是这十个不到的标记符号，却能让人优雅地沉浸式记录，专注内容而不是纠结排版，达到「心中无尘，码字入神」的境界。   
 
-Markdown同时还支持 Latex 语法的数学公式。
+Markdown同时还支持 Latex 语法的数学公式。  
 
 不同的平台虽然都叫Markdown，但是本身Markdown只是一种语法，根据平台的渲染方式不同，将会有其他的一些语法扩展。其中我们前面安装的插件 `Markdown Preview Enhanced` 可以渲染数学公式。
 - [x] 务必简单浏览 **Markdown 基础教程**。 
@@ -39,6 +39,9 @@ Markdown同时还支持 Latex 语法的数学公式。
 - [GitLab Markdown 中文](https://www.bookstack.cn/read/gitlab-doc-zh/docs-408.md)
 - [GitLab Markdown 英文原文](https://docs.gitlab.com/ee/user/markdown.html)
 - [GitHub Markdown Math](https://docs.github.com/zh/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions)
+
+[文档样例](./exampledoc.md)
+
 ## 3 使用 Git 和他人协同
 >本章节的最新内容，请移步查看 [tutotial/doc/git/gitcollaboration.md](../git/gitcollaboration.md)，这里将不再做更新。    
 

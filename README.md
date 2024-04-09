@@ -12,6 +12,7 @@
 - [Markdown文档](./doc/markdown/markdown.md) *未完成*
 - [Markdown文档中的数学公式](./doc/markdown/markdownmath.md) *未完成* 
 - [怎么写一篇教程](./doc/markdown/editdoc.md)
+- [Markdown文档样例](./doc/markdown/exampledoc.md)
 
 #### 协作工具
 
@@ -31,7 +32,7 @@
 #### 库
 
 - [OpenCV](./doc/opencv/configureopencv.md)
-- [Point Cloud Library](./doc/pointcloudlibrary/pcl.md) *未完成*
+- [Point Cloud Library](./doc/pointcloudlibrary/pclcmake.md) *未完成*
 - [QT](./doc/qt/qt.md) *未完成*
 
 #### Linux

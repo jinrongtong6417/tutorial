@@ -1,5 +1,5 @@
-﻿ OpenCV 第一步  
-========================
+﻿ # OpenCV In Windows  
+
 本教程旨在记录Opencv的下载、安装、环境配置过程，以及 CMake 中 OpenCV 的使用。
 
 ## 1. 下载opencv
