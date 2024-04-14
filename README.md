@@ -39,3 +39,7 @@
 
 - [Ubuntu](./doc/ubuntu/ubuntu.md) *未完成*
 - [Debian](./doc/debian/debian.md) *未完成*
+
+#### C++
+
+- [Hello World Linux](./doc/cplusplus/firstcpplinux.md)
