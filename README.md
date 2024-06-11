@@ -34,6 +34,7 @@
 - [OpenCV](./doc/opencv/configureopencv.md)
 - [Point Cloud Library](./doc/pointcloudlibrary/pclcmake.md) *未完成*
 - [QT](./doc/qt/qt.md) *未完成*
+- [DLP](./doc/mfc_dlp/dlp_env_configure.md)
 
 #### Linux
 
