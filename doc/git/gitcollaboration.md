@@ -143,37 +143,55 @@ git push --set-upstream origin jinrongtong
 
 - 确保主分支是最新的
 ```
-# 切换到本地主分支
-git checkout main
-
-# 拉取远端主分支到本地主分支
-git pull origin main
+# 拿取最新的远程的主分支
+git fetch origin main
 ```
-- 切换到分支并拉取最新文件，当我们在请求合并时勾选了删除源分支，该步骤可不执行。
+- 确保在自己的分支下执行
 ```
-# 切换到自己分支
-git checkout your_branch
-
-# 拉取远端该分支到本地该分支
-git pull origin your_branch
-```
-- 合并主分支到自己分支
-```
-# 切换到自己分支
-git checkout your_branch
-
-# 将主分支合并到自己分支
-git merge main
+- 改变自己分支的基
+git rebase main
 ```  
-- 解决合并冲突  
+>[Git 分支 - 变基](https://git-scm.com/book/zh/v2/Git-%E5%88%86%E6%94%AF-%E5%8F%98%E5%9F%BA)  
 
-在合并主分支的更改时，有可能会发生合并冲突。合并冲突是指在合并过程中存在不一致的更改，需要手动解决。当发生合并冲突时，Git会将存在冲突的文件标记为包含冲突的部分，并提供相应的标记。解决合并冲突的一般步骤如下：
+如果在变基的过程中得到提示，产生了合并冲突，请在解决合并冲突后，执行 `git rebase --continue`。
 
-1. 打开包含冲突的文件，并查找冲突标记。
-2. 通过手动编辑文件，选择要保留的更改。
-3. 保存文件，并使用git add命令将解决冲突后的文件标记为已解决。
-4. 最后，使用git commit命令提交解决冲突的更改。  
 
->TODO: 遇到时更新解决方法  
+## 7 解决合并冲突  
 
-**然后回到[第 3 节](#title3)可以继续对文档或者代码做出修改了。**  
+在合并主分支的更改时，有可能会发生合并冲突。当对文件的同一行进行竞争更改时，或者当一个人编辑文件而另一个人删除同一文件时，会发生合并冲突。
+
+#### 7.1 竞争行更改合并冲突
+
+要解决由竞争行更改导致的合并冲突，您必须从新提交的不同分支中选择要合并的更改。
+
+例如，如果你和另一个人都在同一存储库不同分支的同一行中编辑了本文件，则在尝试合并这些分支时会发生合并冲突错误。 必须使用新提交解决这一合并冲突，然后才能合并这些分支。  
+- 查看受冲突影响的文件列表
+```
+git status
+```
+- 使用熟悉的文本编辑器，例如 vscode, gedit 等。打开提示的受冲突的文件。
+
+- 冲突标记为 `<<<<<<< HEAD`, `=======`, `>>>>>>> BRANCH-NAME`。请搜索这些标记，以找到冲突的部分。如
+```
+ If you have questions, please
+ <<<<<<< HEAD
+ open an issue
+ =======
+ ask your question in IRC.
+ >>>>>>> branch-a  
+ channel if it's more urgent.
+```
+- 请决定需要保留的部分，删除不需要的部分，抑或是修改为全新的内容。删除冲突标记，`<<<<<<< HEAD`, `=======`, `>>>>>>> BRANCH-NAME`，并在最终的合并中进行所需的更改。如  
+```
+If you have questions, please open an issue or ask in our IRC channel if it's more urgent.
+```  
+- 添加或暂存您的更改
+```
+git add path\to\file_name
+# or
+git add .
+```
+- 提交您的更改及注释。
+```
+git commit -m "message"
+```
