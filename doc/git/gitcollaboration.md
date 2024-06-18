@@ -143,13 +143,16 @@ git push --set-upstream origin jinrongtong
 
 - 确保主分支是最新的
 ```
-# 拿取最新的远程的主分支
-git fetch origin main
+# 拿取最新的远程的主分支 (如果主分支名为master, 修改以下的main为master)
+git fetch origin
 ```
 - 确保在自己的分支下执行
 ```
-- 改变自己分支的基
-git rebase main
+- 切换到自己的分支
+git checkout my_branch_name
+
+- 改变自己分支的基 (如果主分支名为master, 修改以下的main为master)
+git rebase origin/main
 ```  
 >[Git 分支 - 变基](https://git-scm.com/book/zh/v2/Git-%E5%88%86%E6%94%AF-%E5%8F%98%E5%9F%BA)  
 
