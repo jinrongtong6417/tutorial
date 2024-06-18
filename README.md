@@ -27,13 +27,15 @@
 
 #### 规范
 
-- [C++ 编码规范](./doc/visualstudio/cpp_style.md)
+- [C++ 编码规范](./doc/cplusplus/cpp_style.md)
 
 #### 库
 
-- [OpenCV](./doc/opencv/configureopencv.md)
+- [OpenCV Windows](./doc/opencv/configureopencv.md)
+- [OpenCV Linux](./doc/opencv/opencv_in_linux.md)
 - [Point Cloud Library](./doc/pointcloudlibrary/pclcmake.md) *未完成*
 - [QT](./doc/qt/qt.md) *未完成*
+- [QT Arm64](./doc/qt/cross_compilation_qt_arm64_aarch64.md) *未完成*
 - [DLP](./doc/mfc_dlp/dlp_env_configure.md)
 
 #### Linux
@@ -44,3 +46,7 @@
 #### C++
 
 - [Hello World Linux](./doc/cplusplus/firstcpplinux.md)
+
+#### 提高阅读
+
+- [设计模式](./doc/cplusplus/design_pattern.md)
