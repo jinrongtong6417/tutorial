@@ -198,3 +198,43 @@ git add .
 ```
 git commit -m "message"
 ```
+## 8 说明
+1. 谨慎使用 `git pull` 这种拉取命令，该命令的后果会将其他分支已经提交的内容，被你的分支再次提交。
+如果需要更新分支，使用 `git fetch origin`  && `git rebase origin xxx` (当 xxx = master 时表示与主分支同步) 
+2. `git reset --soft xxxxxx` (xxxx 是一串数字+字母的字符，表示了某一次提交，或者由 git reflog 中显示的某一次操作记录 ) 
+`--soft` 保留当前和要重置的所有分支的修改 
+`--hard` 放弃所有修改
+该命令用于回退操作到指定时刻（时刻由 `git reflog` 或者 commit 的哈希值定义）
+3. 如果提交中包含了不想提交的内容，使用 `git log` 或者 `git reflog` 找到想撤回的时刻，记录哈希值 xxx，调用 `git reset --hard xxx` 。
+4. 然后覆盖提交 `git add .` && `git commit --amend` && `git push -f`
+5. 删除分支的命令 `git branch -D branch_name`  
+6. 习惯使用 `git status` ，`git log`  ，`git reflog` ，`git branch` ，`gitk` 查看代码与参库的状态 
+7. 经常使用 `git fetch origin`  && `git rebase origin master` 与主分支保持同步
+8. 使用 `git stash` 将当前工作内容放在暂存区，使用 `git stash pop` 取出最近一次存在暂存区的工作
+
+## 9 场景说明
+### 1 同时开展多项工作
+如果正在执行工作A ，需要同时开展工作B 
+- 保存 工作A 的内容 
+```sh
+git add .    (保存所有工作内容)
+git stash    （工作内容先放暂存区)
+```
+- 迁出新的工作分支 
+```sh
+git checkout -b xxx_B origin/master (从远程主分支迁出新的 xxx_B 本地分支)
+```
+- 进行工作 B 
+
+
+
+临时保存工作内容除了使用暂存区功能，也可以先提交当前工作内容。
+```sh
+git commit -m "未完成的A 工作"
+```
+然后 迁出新分支 进行工作B
+当想回过来A 工作时， 最后的提交可以使用覆盖上一次提交的命令
+```sh
+git commit --amend 
+```
+同时编辑提交信息为 完成的 消息 `"feat: xxxxx"`
